@@ -28,7 +28,7 @@
 <p>If you choose a photo from your library (for example, to get pose suggestions for a place or to turn a person in a photo into a pose), you pick it with the system photo picker. The app receives only the photo you chose, not access to your library. Cutting a person out of a photo is done on your phone.</p>
 
 <h2>2. On-device suggestions</h2>
-<p>On supported phones, PoseMate can use the on-device language model provided by the operating system (Gemini Nano on Android, Apple Foundation Models on iOS) to explain or refine a pose suggestion when you tap for it. It receives a text description of the scene, not your photo, and it runs on your phone. When the model is not available, the app uses its own built-in rules.</p>
+<p>On supported phones, PoseMate can use the on-device language model provided by the operating system (Gemini Nano on Android, Apple Foundation Models on iOS) to explain or refine a pose suggestion when you tap for it. It receives a short description of the scene and, on models that can read images, the current camera picture. The model runs on your phone: the picture is not stored and is not sent anywhere. The short tip it writes is generated text and may occasionally be inaccurate; you can report a tip that seems wrong or inappropriate through <em>Write to us</em> in Help. When the model is not available, the app uses its own built-in rules.</p>
 
 <h2>3. Information stored only on your device</h2>
 <p>The following stays in the app's private storage on your phone and is never uploaded by us:</p>
